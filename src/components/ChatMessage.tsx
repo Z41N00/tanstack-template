@@ -13,18 +13,18 @@ export const ChatMessage = ({ message, isStreaming = false }: ChatMessageProps) 
   <div
     className={`py-6 streaming-message ${
       message.role === 'assistant'
-        ? 'bg-gradient-to-r from-orange-500/5 to-red-600/5'
+        ? 'z41n-message-assistant'
         : 'bg-transparent'
     }`}
   >
     <div className="flex items-start w-full max-w-3xl gap-4 mx-auto">
       {message.role === 'assistant' ? (
-        <div className="flex items-center justify-center flex-shrink-0 w-8 h-8 ml-4 text-sm font-medium text-white rounded-lg bg-gradient-to-r from-orange-500 to-red-600">
-          AI
+        <div className="flex items-center justify-center flex-shrink-0 w-8 h-8 ml-4 text-[0.6rem] font-semibold text-white rounded-lg z41n-badge tracking-[0.08em]">
+          Z41N
         </div>
       ) : (
-        <div className="flex items-center justify-center flex-shrink-0 w-8 h-8 text-sm font-medium text-white bg-gray-700 rounded-lg">
-          Y
+        <div className="flex items-center justify-center flex-shrink-0 w-8 h-8 text-xs font-semibold text-white rounded-lg z41n-user-badge">
+          YOU
         </div>
       )}
       <div className={`flex-1 min-w-0 mr-4 ${isStreaming ? 'streaming-cursor' : ''}`}>
